@@ -1,17 +1,41 @@
-# contact_management
+# Contact Management App
 
-A new Flutter project.
+A Flutter local database CRUD app built with **SQLite** and **Provider**.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Add new contact
+- View all contacts
+- Update contact information
+- Delete contact with confirmation dialog
+- Search contacts by name
+- Mark contacts as favorite
+- Contact photo upload option
+- Drawer navigation
+- Settings page
+- Favorites page
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Provider
+- sqflite
+- SQLite
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Structure
+
+- `lib/main.dart` - App entry point
+- `lib/models/` - Data models
+- `lib/database/` - SQLite helper
+- `lib/providers/` - State management
+- `lib/screens/` - UI screens
+- `lib/widgets/` - Reusable widgets
+
+## How to Run
+
+1. Clone the repository
+2. Run:
+   ```bash
+   flutter pub get
+   flutter run
